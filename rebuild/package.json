@@ -1,0 +1,23 @@
+{
+  "name": "moonshot-full-selfhost-rebuild",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "hydrate:token": "node scripts/hydrate-token.mjs",
+    "check:selfhost": "node scripts/check-selfhost.mjs",
+    "check:runtime": "node scripts/check-runtime.mjs"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  }
+}

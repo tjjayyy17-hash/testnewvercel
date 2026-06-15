@@ -1,0 +1,13 @@
+{
+  "name": "portal-moonshot-vercel-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "generate:standalone": "node scripts/generate-standalone-html.js"
+  }
+}
